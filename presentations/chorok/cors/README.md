@@ -7,6 +7,8 @@
 
 [CORS 알아보기 발표자료 (PDF, 43쪽)](./slides.pdf)
 
+[CORS 알아보기 짧은 버전 (PDF, 7쪽)](./slides-short.pdf)
+
 # 발표 내용
 1. 자주 보는 에러: "has been blocked by CORS policy"
 2. 브라우저 · 프론트 서버 · 백엔드 서버의 역할과 웹페이지가 만들어지는 과정
