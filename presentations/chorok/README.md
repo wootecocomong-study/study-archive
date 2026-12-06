@@ -2,7 +2,7 @@
 
 | 주제 | 스터디 | 카테고리 |
 |--------|--------|--------|
-| [JPG와 PNG의 차이 알아보기](https://github.com/wootecocomong-study/study-archive/discussions/3) | Wotecocomong 스터디 | ETC |
+| [JPG와 PNG의 차이 알아보기](./jpg-png) | Wotecocomong 스터디 | ETC |
 | [Virtual Memory](./virtual-memory) | JD 스터디 | OS |
 | [CORS 알아보기](./cors) | JD 스터디 | Network |
 | [Proxy와 NGINX](./proxy-nginx) | JD 스터디 | Network |

@@ -4,7 +4,6 @@
 - 발표자: 초록(@2Jaeheon)
 - 스터디: 테크 살롱
 - 카테고리: Database
-- 자료 최종 수정일: 2026-05-28 (실제 발표일은 확인 필요)
 
 [DriverManager VS DataSource 발표자료 (PDF, 17쪽)](./slides.pdf)
 
