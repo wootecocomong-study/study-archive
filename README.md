@@ -7,6 +7,7 @@ Wotecocomong 스터디에서 진행한 내용을 기록합니다.
 <summary><strong>Database</strong></summary>
 
 - [동시성 한눈에 보기!](https://github.com/wootecocomong-study/study-archive/discussions/1)
+- [DriverManager VS DataSource](./presentations/chorok/drivermanager-vs-datasource) (테크 살롱)
 
 </details>
 <details>
@@ -17,12 +18,15 @@ Wotecocomong 스터디에서 진행한 내용을 기록합니다.
 - [UDP](https://github.com/wootecocomong-study/study-archive/discussions/6)
 - [QUIC](https://github.com/wootecocomong-study/study-archive/discussions/7)
 - [방화벽](https://github.com/wootecocomong-study/study-archive/discussions/8)
+- [CORS 알아보기](./presentations/chorok/cors) (JD 스터디)
+- [Proxy와 NGINX](./presentations/chorok/proxy-nginx) (JD 스터디)
 
 </details>
 <details>
 <summary><strong>OS</strong></summary>
 
-* 발표 기록 없음
+- [Virtual Memory](./presentations/chorok/virtual-memory) (JD 스터디)
+- [PCB와 Context Switching](./presentations/chorok/pcb-context-switching) (JD 스터디)
 
 </details>
 <details>
@@ -53,15 +57,21 @@ Wotecocomong 스터디에서 진행한 내용을 기록합니다.
 <details>
 <summary><strong>ETC</strong></summary>
 
-* 발표 기록 없음
+- [JPG와 PNG의 차이 알아보기](https://github.com/wootecocomong-study/study-archive/discussions/3)
+- [검색은 뭘까?](./presentations/chorok/what-is-search) (JD 스터디)
+- [현대 자연어 처리는 어떻게? (AI 현대)](./presentations/chorok/modern-nlp) (JD 스터디)
+- [AI 톺아보기](./presentations/chorok/ai-toppagi) (테크 살롱)
+- [검색 성능, 어떻게 정량적으로 평가할까? (검색 지표)](./presentations/chorok/search-metrics)
 
 </details>
+
+> 초록의 다른 스터디(JD 스터디, 테크 살롱) 발표 자료는 [presentations/chorok](./presentations/chorok)에 모아 두었습니다.
 
 ## 발표 기록
 
 | 날짜 | 발표자 | 카테고리 | 주제 |
 |--------|--------|--------|--------|
-| 2026-06-22 | 초록 | | |
+| 2026-06-22 | 초록 | ETC | [JPG와 PNG의 차이 알아보기](https://github.com/wootecocomong-study/study-archive/discussions/3) |
 | 2026-06-23 | 도우너 | Database | [동시성 한눈에 보기!](https://github.com/wootecocomong-study/study-archive/discussions/1) |
 | 2026-06-24 | 이산 | ORM | [JPA 영속성 컨텍스트](https://github.com/wootecocomong-study/study-archive/discussions/2) |
 | 2026-06-25 | 소낙눈 | Network | [3-way / 4-way Handshake](https://github.com/wootecocomong-study/study-archive/discussions/4) |
