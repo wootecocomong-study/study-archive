@@ -78,16 +78,16 @@ Wotecocomong 스터디에서 진행한 내용을 기록합니다.
 | 2026-07-13 | 도우너 | Java | [GC - 가비지 컬렉션은 왜 이렇게 설계됐을까?](https://github.com/wootecocomong-study/study-archive/discussions/9#discussion-10544892) |
 | 2026-07-14 | 소낙눈 | Network | [흐름 제어 및 혼잡 제어](https://github.com/wootecocomong-study/study-archive/discussions/5) |
 | 2026-07-15 | 이산 | 스프링 | [Dispatcher Servlet](https://github.com/wootecocomong-study/study-archive/discussions/10) |
-| 2026-07-16 | 초록 | | |
+| 2026-07-16 | 초록 | OS | [Virtual Memory](./presentations/chorok/virtual-memory) |
 | 2026-07-20 | 이산 | 스프링 | [Spring Security](https://github.com/wootecocomong-study/study-archive/discussions/11) |
-| 2026-07-21 | 초록 | | |
+| 2026-07-21 | 초록 | Network | [CORS 알아보기](./presentations/chorok/cors) |
 | 2026-07-22 | 도우너 | Java | [GC - 가비지 컬렉션은 왜 이렇게 설계됐을까?](https://github.com/wootecocomong-study/study-archive/discussions/9#discussion-10544892) |
 | 2026-07-23 | 소낙눈 | Network | [UDP](https://github.com/wootecocomong-study/study-archive/discussions/6) |
 | 2026-07-28 | 도우너 | Java | [GC - 가비지 컬렉션은 왜 이렇게 설계됐을까?](https://github.com/wootecocomong-study/study-archive/discussions/9#discussion-10544892) |
 | 2026-07-29 | 소낙눈 | Network | [QUIC](https://github.com/wootecocomong-study/study-archive/discussions/7) |
-| 2026-07-30 | 초록 | | |
+| 2026-07-30 | 초록 | Network | [Proxy와 NGINX](./presentations/chorok/proxy-nginx) |
 | 2026-08-03 | 소낙눈 | Network | [방화벽](https://github.com/wootecocomong-study/study-archive/discussions/8)|
-| 2026-08-04 | 초록 | | |
+| 2026-08-04 | 초록 | ETC | [현대 자연어 처리는 어떻게? (AI 현대)](./presentations/chorok/modern-nlp) |
 | 2026-08-05 | 이산 | Infra | [Docker 기초 개념](https://github.com/wootecocomong-study/study-archive/discussions/12) |
 | 2026-08-06 | 도우너 | | |
 | 2026-09-23 | 초도산눈 | 토론 | [로그인 상태는 서버 세션으로 관리해야 하는가, JWT 같은 토큰으로 관리해야 하는가?](https://github.com/wootecocomong-study/study-archive/discussions/13) |
